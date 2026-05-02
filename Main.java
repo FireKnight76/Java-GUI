@@ -1,6 +1,9 @@
 
 public class Main {
     public static void main(String[] args) {
-        new MainGUI();
+        // MainGUI.ClickerGUI();
+        // MainGUI.buttonListenerSetup();
+
+        MainGUI.TicTacToe();
     }
 }
